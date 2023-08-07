@@ -7,4 +7,4 @@
 - [230808](https://github.com/JYPEntertainment/shroop/wiki/)
 
 # 🗓️ 스프린트 기록
-- [스프린트 1](https://github.com/JYPEntertainment/shroop/wiki/)
+- [스프린트 1](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8(230802~230804))
