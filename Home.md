@@ -1,1 +1,6 @@
-Welcome to the shroop wiki!
+## Team-Member
+
+|                                        Developer                                         |                                         Developer                                         |                                        Developer                                         |                                        Developer                                         |
+| :--------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: |
+| <img src="https://avatars.githubusercontent.com/u/72537762?v=4" width=400px alt="지윤"/> | <img src="https://avatars.githubusercontent.com/u/122027452?v=4" width=400px alt="진영"/> | <img src="https://avatars.githubusercontent.com/u/81675744?v=4" width=400px alt="종민"/> | <img src="https://avatars.githubusercontent.com/u/81614820?v=4" width=400px alt="태식"/> |
+|                          [지윤](https://github.com/Jiyun-Parkk)                          |                             [진영](https://github.com/jiny798)                             |                            [종민](https://github.com/Jo-ormi)                             |                            [태식](https://github.com/xotlr333)                            |
