@@ -2,10 +2,10 @@
 - [슈룹 팀원 소개](https://github.com/JYPEntertainment/shroop/wiki/)
 
 # 🛠 팀 컨벤션
-- [Issue 컨벤션]
-- [PR 컨벤션]
-- [프론트 컨벤션]
-- [백엔드 컨벤션]
+- [Issue 작성 컨벤션]
+- [PR 작성 컨벤션]
+- [프론트 코드 컨벤션]
+- [백엔드 코드 컨벤션]
 
 # 📝 데일리 스크럼
 - [230808](https://github.com/JYPEntertainment/shroop/wiki/)
