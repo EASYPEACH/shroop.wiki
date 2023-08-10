@@ -18,3 +18,4 @@
 - [회고 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 🐞 트러블 슈팅
+- [트러블 슈팅 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF)
