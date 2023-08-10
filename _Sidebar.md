@@ -8,6 +8,7 @@
 - [백엔드 코드 컨벤션]()
 
 # 📝 데일리 스크럼
+- [스크럼 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [230809](https://github.com/JYPEntertainment/shroop/wiki/230809)
 - [230810](https://github.com/JYPEntertainment/shroop/wiki/230810)
 
