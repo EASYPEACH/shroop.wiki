@@ -9,6 +9,7 @@
 - [슈룹 팀의 스크럼 문화](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%88%EB%A3%B9-%ED%8C%80%EC%9D%98-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AC%B8%ED%99%94)
 - [230809](https://github.com/JYPEntertainment/shroop/wiki/230809)
 - [230810](https://github.com/JYPEntertainment/shroop/wiki/230810)
+- [230811](https://github.com/JYPEntertainment/shroop/wiki/230811)
 - [스크럼 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 🗓️ 스프린트 기록
