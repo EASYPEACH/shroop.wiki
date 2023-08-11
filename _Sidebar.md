@@ -2,6 +2,7 @@
 - [슈룹 팀원 소개](https://github.com/JYPEntertainment/shroop/wiki/)
 
 # 🛠 팀 컨벤션
+- [Git 컨벤션]()
 - [프론트 코드 컨벤션]()
 - [백엔드 코드 컨벤션]()
 
