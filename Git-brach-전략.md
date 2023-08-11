@@ -1,5 +1,5 @@
 # Git branch 전략
-Git-flow는 기본적으로 5가지의 브랜치를 사용하여 운영한다.
+Git branch는 기본적으로 4가지의 브랜치를 사용하여 운영한다.
 
 - 주요 브랜치 - `main`, `backend`, `frontend`
 - 서브 브랜치 - `feat`
