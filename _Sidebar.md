@@ -3,7 +3,7 @@
 
 # 🛠 팀 컨벤션
 - [Git 컨벤션](https://github.com/EASYPEACH/shroop/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Git flow](https://github.com/EASYPEACH/shroop/wiki/Git-bracnh-%EC%A0%84%EB%9E%B5)
+- [Git branch 전략](https://github.com/EASYPEACH/shroop/wiki/Git-bracnh-%EC%A0%84%EB%9E%B5)
 - [프론트 코드 컨벤션]()
 - [백엔드 코드 컨벤션]()
 
