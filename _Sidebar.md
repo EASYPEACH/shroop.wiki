@@ -15,7 +15,7 @@
 - [스크럼 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 🗓️ 스프린트 기록
-- [스프린트 230802~230804](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8(23.08.02~23.08.04))
+- [스프린트 230802~230804](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8(230802~230804))
 - [스프린트 230807~230812](https://github.com/EASYPEACH/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8(23.08.07~23.08.12))
 
 # ✍️ 팀원 회고
