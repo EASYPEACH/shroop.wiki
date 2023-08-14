@@ -5,7 +5,7 @@
 - [Git 컨벤션](https://github.com/EASYPEACH/shroop/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Git branch 전략](https://github.com/EASYPEACH/shroop/wiki/Git-brach-%EC%A0%84%EB%9E%B5)
 - [프론트 코드 컨벤션](https://github.com/EASYPEACH/shroop/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [백엔드 코드 컨벤션]()
+- [백엔드 코드 컨벤션](https://github.com/EASYPEACH/shroop/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 📝 데일리 스크럼
 - [슈룹 팀의 스크럼 문화](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%88%EB%A3%B9-%ED%8C%80%EC%9D%98-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AC%B8%ED%99%94)
