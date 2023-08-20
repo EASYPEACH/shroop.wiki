@@ -25,6 +25,7 @@
 # ✍️ 팀원 회고
 - [회고 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [회고 230802~230812](https://github.com/EASYPEACH/shroop/wiki/%ED%9A%8C%EA%B3%A0-230802~230812)
+- [회고 230814~230820](https://github.com/EASYPEACH/shroop/wiki/%ED%9A%8C%EA%B3%A0-230814-~-230820)
 
 # 🐞 트러블 슈팅
 - [트러블 슈팅 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF)
