@@ -39,15 +39,15 @@ chore | 개발 환경
 
 커밋 유형 | 의미
 -- | --
-feat | 새로운 기능 추가
-fix | 버그 수정
-docs | 문서 수정
-style | 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
-design | CSS 등 사용자 UI 디자인 변경
-refactor | 코드 리팩토링
-chore | 빌드 업무 수정, 패키지 매니저 수정 (ex .gitignore 수정 같은 경우)
-rename | 파일 또는 폴더 명을 수정하거나 옮기는 작업
-remove | 파일을 삭제하는 작업
+Feat | 새로운 기능 추가
+Fix | 버그 수정
+Docs | 문서 수정
+Style | 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
+Design | CSS 등 사용자 UI 디자인 변경
+Refactor | 코드 리팩토링
+Chore | 빌드 업무 수정, 패키지 매니저 수정 (ex .gitignore 수정 같은 경우)
+Rename | 파일 또는 폴더 명을 수정하거나 옮기는 작업
+Remove | 파일을 삭제하는 작업
 
 ### 📍 제목
 
