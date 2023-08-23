@@ -48,6 +48,7 @@ Refactor | 코드 리팩토링
 Chore | 빌드 업무 수정, 패키지 매니저 수정 (ex .gitignore 수정 같은 경우)
 Rename | 파일 또는 폴더 명을 수정하거나 옮기는 작업
 Remove | 파일을 삭제하는 작업
+Test | 테스트 코드 작성
 
 ### 📍 제목
 
