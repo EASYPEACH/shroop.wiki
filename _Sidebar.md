@@ -19,6 +19,7 @@
 - [230821](https://github.com/EASYPEACH/shroop/wiki/230821)
 - [230822](https://github.com/EASYPEACH/shroop/wiki/230822)
 - [230823](https://github.com/EASYPEACH/shroop/wiki/230823)
+- [230824](https://github.com/EASYPEACH/shroop/wiki/230824)
 - [스크럼 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 # 🗓️ 스프린트 기록
