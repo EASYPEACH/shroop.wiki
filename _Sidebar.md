@@ -39,6 +39,7 @@
 - [스프린트 230814~230820](https://github.com/EASYPEACH/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8(23.08.14~23.08.20))
 - [스프린트 230821~230825](https://github.com/EASYPEACH/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-230821-~-230825)
 - [스프린트 230828~230901](https://github.com/EASYPEACH/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-5%EC%A3%BC%EC%B0%A8-230828-~-230901)
+- [스프린트 230904~230908](https://github.com/EASYPEACH/shroop/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-6%EC%A3%BC%EC%B0%A8-230904~230908)
 
 # ✍️ 팀원 회고
 - [회고 템플릿](https://github.com/JYPEntertainment/shroop/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
